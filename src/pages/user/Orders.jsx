@@ -1,9 +1,7 @@
 import React, { useState } from 'react';
-import { useAuth } from '../../auth/AuthContext';
 import { useData } from '../../context/DataContext';
 
 const Orders = () => {
-  const { user } = useAuth();
   const { orders } = useData();
   const [filter, setFilter] = useState('All');
   const [expandedRows, setExpandedRows] = useState({});

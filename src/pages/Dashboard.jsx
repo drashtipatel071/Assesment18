@@ -1,5 +1,4 @@
-import React, { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import React, { useState } from 'react';
 import { useAuth } from '../auth/AuthContext';
 import { usePermissions } from '../auth/usePermissions';
 import Modal from '../components/Modal';
@@ -7,7 +6,6 @@ import Modal from '../components/Modal';
 const Dashboard = () => {
   const { user } = useAuth();
   const permissions = usePermissions();
-  const navigate = useNavigate();
 
   // Timeline State
   const [timeline, setTimeline] = useState([

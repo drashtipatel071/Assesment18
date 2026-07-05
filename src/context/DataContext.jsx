@@ -30,7 +30,7 @@ export const DataProvider = ({ children }) => {
     return saved ? JSON.parse(saved) : initialProducts;
   });
 
-  const [orders, setOrders] = useState(() => {
+  const [orders] = useState(() => {
     const saved = localStorage.getItem('mockOrders');
     return saved ? JSON.parse(saved) : initialOrders;
   });
